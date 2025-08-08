@@ -1,0 +1,52 @@
+
+    <html>
+    <head>
+        <title>TCS.NS ML Report</title>
+        <style>
+            body { font-family: Arial, sans-serif; padding: 20px; background-color: #f5f5f5; }
+            h1 { color: #333; }
+            .section { margin-bottom: 20px; }
+            .chart { max-width: 700px; }
+            pre { background: #eee; padding: 10px; border-left: 4px solid #888; }
+            a { color: #007BFF; text-decoration: none; }
+        </style>
+    </head>
+    <body>
+        <h1>📈 TCS.NS ML Signal Report</h1>
+
+        <div class="section">
+            <h2>🧠 Model Accuracy</h2>
+            <p><strong>Accuracy:</strong> 0.4111</p>
+        </div>
+
+        <div class="section">
+            <h2>📊 Signal Distribution</h2>
+            <pre>Counter({np.int64(1): 42, np.int64(0): 33, np.int64(-1): 15})</pre>
+        </div>
+
+        <div class="section">
+            <h2>📋 Classification Report</h2>
+            <pre>              precision    recall  f1-score   support
+
+          -1       1.00      1.00      1.00        15
+           0       0.27      0.24      0.25        38
+           1       0.31      0.35      0.33        37
+
+    accuracy                           0.41        90
+   macro avg       0.53      0.53      0.53        90
+weighted avg       0.41      0.41      0.41        90
+</pre>
+        </div>
+
+        <div class="section">
+            <h2>🖼️ Signal Chart</h2>
+            <img src="../charts_ml/TCS.NS_ml_signals.png" class="chart" />
+        </div>
+
+        <div class="section">
+            <h2>📁 Download Signals CSV</h2>
+            <a href="../ml_signals/ML_Signals_TCS.NS.csv" download>Download ML_Signals_TCS.NS.csv</a>
+        </div>
+    </body>
+    </html>
+    

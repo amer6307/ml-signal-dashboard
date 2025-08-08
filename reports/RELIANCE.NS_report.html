@@ -1,0 +1,52 @@
+
+    <html>
+    <head>
+        <title>RELIANCE.NS ML Report</title>
+        <style>
+            body { font-family: Arial, sans-serif; padding: 20px; background-color: #f5f5f5; }
+            h1 { color: #333; }
+            .section { margin-bottom: 20px; }
+            .chart { max-width: 700px; }
+            pre { background: #eee; padding: 10px; border-left: 4px solid #888; }
+            a { color: #007BFF; text-decoration: none; }
+        </style>
+    </head>
+    <body>
+        <h1>📈 RELIANCE.NS ML Signal Report</h1>
+
+        <div class="section">
+            <h2>🧠 Model Accuracy</h2>
+            <p><strong>Accuracy:</strong> 0.4444</p>
+        </div>
+
+        <div class="section">
+            <h2>📊 Signal Distribution</h2>
+            <pre>Counter({np.int64(1): 80, np.int64(-1): 6, np.int64(0): 4})</pre>
+        </div>
+
+        <div class="section">
+            <h2>📋 Classification Report</h2>
+            <pre>              precision    recall  f1-score   support
+
+          -1       1.00      0.24      0.39        25
+           0       0.50      0.06      0.11        31
+           1       0.40      0.94      0.56        34
+
+    accuracy                           0.44        90
+   macro avg       0.63      0.42      0.35        90
+weighted avg       0.60      0.44      0.36        90
+</pre>
+        </div>
+
+        <div class="section">
+            <h2>🖼️ Signal Chart</h2>
+            <img src="../charts_ml/RELIANCE.NS_ml_signals.png" class="chart" />
+        </div>
+
+        <div class="section">
+            <h2>📁 Download Signals CSV</h2>
+            <a href="../ml_signals/ML_Signals_RELIANCE.NS.csv" download>Download ML_Signals_RELIANCE.NS.csv</a>
+        </div>
+    </body>
+    </html>
+    
